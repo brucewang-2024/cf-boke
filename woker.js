@@ -6,8 +6,8 @@ const ACCOUNT = { //账号相关，安全性更高
   "user" : "设置你的博客登录用户名", //博客后台用户名
   "password" : "设置你的登录密码", //博客后台密码
   "third_token" : "cfblog", //开放token，当前仅允许访问/admin/search.xml，/admin/sitemap.xml时可用，在cfblog_token的头信息中传递
-  "cacheZoneId":"d8eccebde8f28ecb9d45a9a4a231ff6e",//区域 ID
-  "cacheToken":"p9qWyahIdY7FVAx2yYm3RsSh-oEs3K7FCb7MXwMb",//API token
+  "cacheZoneId":"域名对应是区域ID",//区域 ID
+  "cacheToken":"创建该域名特定区域清除缓存的AIP令牌",//API token
 
   "kv_var": this['CFBLOG'],//workers绑定kv时用的变量名
 }
